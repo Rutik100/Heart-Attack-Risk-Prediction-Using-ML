@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Datasets & images
+dataset/
+Test Images/
+Documents/
+*.jpg
+*.jpeg
+*.png
+
+# Copies & temp files
+* - Copy.py
+* - Copy.txt
+
+# Model files (optional – usually large)
+*.pb
+
+# OS / editor files
+.DS_Store
